@@ -1,7 +1,45 @@
 {
-  "updated_at": "2026-12-29T01:28:49.545643+00:00",
-  "total": 24,
+  "updated_at": "2026-12-29T08:38:57.133110+00:00",
+  "total": 20,
   "items": [
+    {
+      "id": 3631670961,
+      "source": "Eurohoops",
+      "category": "official",
+      "url": "https://www.eurohoops.net/en/trademarks/2056887/barkas-breakdown-virtus-bologna-the-pleasant-surprise-that-nobody-saw-coming/",
+      "published": "Tue, 29 Dec 2026 08:00:28 +0000",
+      "title": {
+        "es": "Barkas Breakdown: Virtus Bologna, the pleasant surprise that nobody saw coming",
+        "en": "Barkas Breakdown: Virtus Bologna, the pleasant surprise that nobody saw coming",
+        "tr": "Barkas Breakdown: Virtus Bologna, the pleasant surprise that nobody saw coming",
+        "el": "Barkas Breakdown: Virtus Bologna, the pleasant surprise that nobody saw coming"
+      },
+      "summary": {
+        "es": "In a EuroLeague increasingly dominated by financial power and established stars, Virtus is making a statement: a good basketball team can still be built through ideas, chemistry and the courage to take a few risks The post Barkas Breakdown:...",
+        "en": "In a EuroLeague increasingly dominated by financial power and established stars, Virtus is making a statement: a good basketball team can still be built through ideas, chemistry and the courage to take a few risks The post Barkas Breakdown:...",
+        "tr": "In a EuroLeague increasingly dominated by financial power and established stars, Virtus is making a statement: a good basketball team can still be built through ideas, chemistry and the courage to take a few risks The post Barkas Breakdown:...",
+        "el": "In a EuroLeague increasingly dominated by financial power and established stars, Virtus is making a statement: a good basketball team can still be built through ideas, chemistry and the courage to take a few risks The post Barkas Breakdown:..."
+      }
+    },
+    {
+      "id": 1260833229,
+      "source": "Eurohoops",
+      "category": "rumor",
+      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
+      "published": "Tue, 29 Dec 2026 05:07:15 +0000",
+      "title": {
+        "es": "Euroleague confirms latest player availability before Round 20 games",
+        "en": "Euroleague confirms latest player availability before Round 20 games",
+        "tr": "Euroleague confirms latest player availability before Round 20 games",
+        "el": "Euroleague confirms latest player availability before Round 20 games"
+      },
+      "summary": {
+        "es": "The official injury report ahead of Round 20 in the 2026–27 EuroLeague Regular Season The post Euroleague confirms latest player availability before Round 20 games appeared first on Eurohoops .",
+        "en": "The official injury report ahead of Round 20 in the 2026–27 EuroLeague Regular Season The post Euroleague confirms latest player availability before Round 20 games appeared first on Eurohoops .",
+        "tr": "The official injury report ahead of Round 20 in the 2026–27 EuroLeague Regular Season The post Euroleague confirms latest player availability before Round 20 games appeared first on Eurohoops .",
+        "el": "The official injury report ahead of Round 20 in the 2026–27 EuroLeague Regular Season The post Euroleague confirms latest player availability before Round 20 games appeared first on Eurohoops ."
+      }
+    },
     {
       "id": 2066344528,
       "source": "Eurohoops",
@@ -22,98 +60,60 @@
       }
     },
     {
-      "id": 2893256819,
-      "source": "Eurohoops",
+      "id": 1073124480,
+      "source": "BasketNews",
       "category": "official",
-      "url": "https://www.eurohoops.net/tr/euroleague-tr/2056794/ibrahim-kutluay-omer-ile-ncaaden-ilgilenen-takimlar-var/",
-      "published": "Mon, 28 Dec 2026 20:44:11 +0000",
+      "url": "https://basketnews.com/news-262009-euroleague-midseason-standings-historical-trends-playoff-race.html#utm_medium=rss&utm_content=news",
+      "published": "Tue, 29 Dec 2026 08:15:02 +0000",
       "title": {
-        "es": "İbrahim Kutluay: “Ömer ile NCAA’den İlgilenen Takımlar Var”",
-        "en": "İbrahim Kutluay: “Ömer ile NCAA’den İlgilenen Takımlar Var”",
-        "tr": "İbrahim Kutluay: “Ömer ile NCAA’den İlgilenen Takımlar Var”",
-        "el": "İbrahim Kutluay: “Ömer ile NCAA’den İlgilenen Takımlar Var”"
+        "es": "EuroLeague's midseason curse: Why the current standings could be misleading",
+        "en": "EuroLeague's midseason curse: Why the current standings could be misleading",
+        "tr": "EuroLeague's midseason curse: Why the current standings could be misleading",
+        "el": "EuroLeague's midseason curse: Why the current standings could be misleading"
       },
       "summary": {
-        "es": "İbrahim Kutluay, oğlu Ömer Kutluay’ın Real Madrid’deki geleceği ve NCAA’den aldığı teklifler hakkında konuştu. The post İbrahim Kutluay: &#8220;Ömer ile NCAA&#8217;den İlgilenen Takımlar Var&#8221; appeared first on Eurohoops .",
-        "en": "İbrahim Kutluay, oğlu Ömer Kutluay’ın Real Madrid’deki geleceği ve NCAA’den aldığı teklifler hakkında konuştu. The post İbrahim Kutluay: &#8220;Ömer ile NCAA&#8217;den İlgilenen Takımlar Var&#8221; appeared first on Eurohoops .",
-        "tr": "İbrahim Kutluay, oğlu Ömer Kutluay’ın Real Madrid’deki geleceği ve NCAA’den aldığı teklifler hakkında konuştu. The post İbrahim Kutluay: &#8220;Ömer ile NCAA&#8217;den İlgilenen Takımlar Var&#8221; appeared first on Eurohoops .",
-        "el": "İbrahim Kutluay, oğlu Ömer Kutluay’ın Real Madrid’deki geleceği ve NCAA’den aldığı teklifler hakkında konuştu. The post İbrahim Kutluay: &#8220;Ömer ile NCAA&#8217;den İlgilenen Takımlar Var&#8221; appeared first on Eurohoops ."
+        "es": "Nineteen rounds down, nineteen to go. The first half of the 2026-27 EuroLeague regular season is officially in the books. Defending champions Olympiacos Piraeus lead the standings, yet just a single win separates seventh-placed Real Madrid ...",
+        "en": "Nineteen rounds down, nineteen to go. The first half of the 2026-27 EuroLeague regular season is officially in the books. Defending champions Olympiacos Piraeus lead the standings, yet just a single win separates seventh-placed Real Madrid ...",
+        "tr": "Nineteen rounds down, nineteen to go. The first half of the 2026-27 EuroLeague regular season is officially in the books. Defending champions Olympiacos Piraeus lead the standings, yet just a single win separates seventh-placed Real Madrid ...",
+        "el": "Nineteen rounds down, nineteen to go. The first half of the 2026-27 EuroLeague regular season is officially in the books. Defending champions Olympiacos Piraeus lead the standings, yet just a single win separates seventh-placed Real Madrid ..."
       }
     },
     {
-      "id": 1467316243,
-      "source": "Eurohoops",
+      "id": 3979001181,
+      "source": "Gigantes del Basket",
+      "category": "official",
+      "url": "https://www.gigantes.com/euroliga/cuando-juega-real-madrid/",
+      "published": "Tue, 29 Dec 2026 04:00:00 +0000",
+      "title": {
+        "es": "Cuándo juega el Real Madrid de baloncesto: hoy martes 29 vs Dubai, hora y TV",
+        "en": "Cuándo juega el Real Madrid de baloncesto: hoy martes 29 vs Dubai, hora y TV",
+        "tr": "Cuándo juega el Real Madrid de baloncesto: hoy martes 29 vs Dubai, hora y TV",
+        "el": "Cuándo juega el Real Madrid de baloncesto: hoy martes 29 vs Dubai, hora y TV"
+      },
+      "summary": {
+        "es": "El Real Madrid de baloncesto juega hoy martes 29 de diciembre contra el Dubai Basketball a las 21:00h (20:00h en Canarias) en el Movistar Arena, en la jornada 20 de la Euroliga, por Movistar+ y EuroLeague.TV. La entrada Cuándo juega el Real...",
+        "en": "El Real Madrid de baloncesto juega hoy martes 29 de diciembre contra el Dubai Basketball a las 21:00h (20:00h en Canarias) en el Movistar Arena, en la jornada 20 de la Euroliga, por Movistar+ y EuroLeague.TV. La entrada Cuándo juega el Real...",
+        "tr": "El Real Madrid de baloncesto juega hoy martes 29 de diciembre contra el Dubai Basketball a las 21:00h (20:00h en Canarias) en el Movistar Arena, en la jornada 20 de la Euroliga, por Movistar+ y EuroLeague.TV. La entrada Cuándo juega el Real...",
+        "el": "El Real Madrid de baloncesto juega hoy martes 29 de diciembre contra el Dubai Basketball a las 21:00h (20:00h en Canarias) en el Movistar Arena, en la jornada 20 de la Euroliga, por Movistar+ y EuroLeague.TV. La entrada Cuándo juega el Real..."
+      }
+    },
+    {
+      "id": 1615504458,
+      "source": "Gigantes del Basket",
       "category": "rumor",
-      "url": "https://www.eurohoops.net/tr/euroleague-tr/2056777/olympiakos-yildiz-guardinin-euroleaguede-transfer-yolunu-kapatti/",
-      "published": "Mon, 28 Dec 2026 19:25:18 +0000",
+      "url": "https://www.gigantes.com/euroliga/fecha-clave-mercado-euroliga/",
+      "published": "Tue, 29 Dec 2026 04:00:00 +0000",
       "title": {
-        "es": "Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı",
-        "en": "Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı",
-        "tr": "Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı",
-        "el": "Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı"
+        "es": "Mercado Euroliga: venció el plazo clave, qué queda abierto hasta el 3 de marzo",
+        "en": "Mercado Euroliga: venció el plazo clave, qué queda abierto hasta el 3 de marzo",
+        "tr": "Mercado Euroliga: venció el plazo clave, qué queda abierto hasta el 3 de marzo",
+        "el": "Mercado Euroliga: venció el plazo clave, qué queda abierto hasta el 3 de marzo"
       },
       "summary": {
-        "es": "Olympiakos, Jordan Loyd’u EuroLeague kadrosuna dahil ederken Tyler Dorsey’i listede tuttu. Maccabi Tel Aviv ise Daniel Theis’i kadrosundan çıkardı. The post Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı appeared first o...",
-        "en": "Olympiakos, Jordan Loyd’u EuroLeague kadrosuna dahil ederken Tyler Dorsey’i listede tuttu. Maccabi Tel Aviv ise Daniel Theis’i kadrosundan çıkardı. The post Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı appeared first o...",
-        "tr": "Olympiakos, Jordan Loyd’u EuroLeague kadrosuna dahil ederken Tyler Dorsey’i listede tuttu. Maccabi Tel Aviv ise Daniel Theis’i kadrosundan çıkardı. The post Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı appeared first o...",
-        "el": "Olympiakos, Jordan Loyd’u EuroLeague kadrosuna dahil ederken Tyler Dorsey’i listede tuttu. Maccabi Tel Aviv ise Daniel Theis’i kadrosundan çıkardı. The post Olympiakos, Yıldız Guardının EuroLeague’de Transfer Yolunu Kapattı appeared first o..."
-      }
-    },
-    {
-      "id": 2996141031,
-      "source": "Eurohoops",
-      "category": "official",
-      "url": "https://www.eurohoops.net/el/euroleague-el-2/2056768/olimpiakos-diatirise-ton-ntorsei-sti-lista-tis-evroligkas/",
-      "published": "Mon, 28 Dec 2026 19:04:17 +0000",
-      "title": {
-        "es": "Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας",
-        "en": "Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας",
-        "tr": "Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας",
-        "el": "Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας"
-      },
-      "summary": {
-        "es": "Ο Ολυμπιακός διατήρησε στο ρόστερ της Ευρωλίγκας τον Τάιλερ Ντόρσεϊ, κάτι που σημαίνει πως δεν μπορεί πλέον να αγωνιστεί σε άλλη ομάδα της διοργάνωσης της σεζόν 2026-27. The post Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας a...",
-        "en": "Ο Ολυμπιακός διατήρησε στο ρόστερ της Ευρωλίγκας τον Τάιλερ Ντόρσεϊ, κάτι που σημαίνει πως δεν μπορεί πλέον να αγωνιστεί σε άλλη ομάδα της διοργάνωσης της σεζόν 2026-27. The post Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας a...",
-        "tr": "Ο Ολυμπιακός διατήρησε στο ρόστερ της Ευρωλίγκας τον Τάιλερ Ντόρσεϊ, κάτι που σημαίνει πως δεν μπορεί πλέον να αγωνιστεί σε άλλη ομάδα της διοργάνωσης της σεζόν 2026-27. The post Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας a...",
-        "el": "Ο Ολυμπιακός διατήρησε στο ρόστερ της Ευρωλίγκας τον Τάιλερ Ντόρσεϊ, κάτι που σημαίνει πως δεν μπορεί πλέον να αγωνιστεί σε άλλη ομάδα της διοργάνωσης της σεζόν 2026-27. The post Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στo ρόστερ της Ευρωλίγκας a..."
-      }
-    },
-    {
-      "id": 38167354,
-      "source": "Eurohoops",
-      "category": "official",
-      "url": "https://www.eurohoops.net/tr/euroleague-tr/2056763/mathias-lessort-saras-rakiplerinin-hucum-duzenini-nasil-bozacagini-cok-iyi-biliyor/",
-      "published": "Mon, 28 Dec 2026 18:45:44 +0000",
-      "title": {
-        "es": "Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor”",
-        "en": "Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor”",
-        "tr": "Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor”",
-        "el": "Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor”"
-      },
-      "summary": {
-        "es": "Panathinaikos’un Fransız yıldızı Mathias Lessort, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor” appeared first on Eurohoops .",
-        "en": "Panathinaikos’un Fransız yıldızı Mathias Lessort, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor” appeared first on Eurohoops .",
-        "tr": "Panathinaikos’un Fransız yıldızı Mathias Lessort, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor” appeared first on Eurohoops .",
-        "el": "Panathinaikos’un Fransız yıldızı Mathias Lessort, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Mathias Lessort: “Saras, Rakiplerinin Hücum Düzenini Nasıl Bozacağını Çok İyi Biliyor” appeared first on Eurohoops ."
-      }
-    },
-    {
-      "id": 1743978899,
-      "source": "Eurohoops",
-      "category": "official",
-      "url": "https://www.eurohoops.net/tr/euroleague-tr/2056758/zeljko-obradovicten-sarasa-ovgu-harika-bir-koc-muhtesem-bir-insan/",
-      "published": "Mon, 28 Dec 2026 18:30:36 +0000",
-      "title": {
-        "es": "Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan”",
-        "en": "Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan”",
-        "tr": "Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan”",
-        "el": "Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan”"
-      },
-      "summary": {
-        "es": "Panathinaikos Başantrenörü Zeljko Obradovic, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan” appeared first on Eurohoops .",
-        "en": "Panathinaikos Başantrenörü Zeljko Obradovic, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan” appeared first on Eurohoops .",
-        "tr": "Panathinaikos Başantrenörü Zeljko Obradovic, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan” appeared first on Eurohoops .",
-        "el": "Panathinaikos Başantrenörü Zeljko Obradovic, Fenerbahçe Tarfin karşılaşması öncesinde açıklamalarda bulundu. The post Zeljko Obradovic’ten Saras’a Övgü: “Harika Bir Koç, Muhteşem Bir İnsan” appeared first on Eurohoops ."
+        "es": "El plazo clave del mercado de la Euroliga venció ayer lunes 28 de diciembre: ya no se puede dar de baja a un jugador para que cambie a otro equipo de la competición esta temporada; agentes libres y jugadores de otras ligas podrán inscribirs...",
+        "en": "El plazo clave del mercado de la Euroliga venció ayer lunes 28 de diciembre: ya no se puede dar de baja a un jugador para que cambie a otro equipo de la competición esta temporada; agentes libres y jugadores de otras ligas podrán inscribirs...",
+        "tr": "El plazo clave del mercado de la Euroliga venció ayer lunes 28 de diciembre: ya no se puede dar de baja a un jugador para que cambie a otro equipo de la competición esta temporada; agentes libres y jugadores de otras ligas podrán inscribirs...",
+        "el": "El plazo clave del mercado de la Euroliga venció ayer lunes 28 de diciembre: ya no se puede dar de baja a un jugador para que cambie a otro equipo de la competición esta temporada; agentes libres y jugadores de otras ligas podrán inscribirs..."
       }
     },
     {
@@ -133,25 +133,6 @@
         "en": "Željko Drčelić cifra en 19,5 millones los ingresos propios previstos en el plan inicial y asegura que el club está al día con la plantilla y el cuerpo técnico actuales. La entrada El presidente del Estrella Roja explica las cuentas del club...",
         "tr": "Željko Drčelić cifra en 19,5 millones los ingresos propios previstos en el plan inicial y asegura que el club está al día con la plantilla y el cuerpo técnico actuales. La entrada El presidente del Estrella Roja explica las cuentas del club...",
         "el": "Željko Drčelić cifra en 19,5 millones los ingresos propios previstos en el plan inicial y asegura que el club está al día con la plantilla y el cuerpo técnico actuales. La entrada El presidente del Estrella Roja explica las cuentas del club..."
-      }
-    },
-    {
-      "id": 1615504458,
-      "source": "Gigantes del Basket",
-      "category": "rumor",
-      "url": "https://www.gigantes.com/euroliga/fecha-clave-mercado-euroliga/",
-      "published": "Mon, 28 Dec 2026 14:00:00 +0000",
-      "title": {
-        "es": "Hoy lunes 28 vence el plazo clave del mercado de la Euroliga",
-        "en": "Hoy lunes 28 vence el plazo clave del mercado de la Euroliga",
-        "tr": "Hoy lunes 28 vence el plazo clave del mercado de la Euroliga",
-        "el": "Hoy lunes 28 vence el plazo clave del mercado de la Euroliga"
-      },
-      "summary": {
-        "es": "Hoy lunes 28 de diciembre vence el plazo para dar de baja a un jugador y que pueda cambiar a otro equipo de la Euroliga; después, agentes libres y jugadores de otras ligas podrán inscribirse hasta el 3 de marzo a las 18:00. La entrada Hoy l...",
-        "en": "Hoy lunes 28 de diciembre vence el plazo para dar de baja a un jugador y que pueda cambiar a otro equipo de la Euroliga; después, agentes libres y jugadores de otras ligas podrán inscribirse hasta el 3 de marzo a las 18:00. La entrada Hoy l...",
-        "tr": "Hoy lunes 28 de diciembre vence el plazo para dar de baja a un jugador y que pueda cambiar a otro equipo de la Euroliga; después, agentes libres y jugadores de otras ligas podrán inscribirse hasta el 3 de marzo a las 18:00. La entrada Hoy l...",
-        "el": "Hoy lunes 28 de diciembre vence el plazo para dar de baja a un jugador y que pueda cambiar a otro equipo de la Euroliga; después, agentes libres y jugadores de otras ligas podrán inscribirse hasta el 3 de marzo a las 18:00. La entrada Hoy l..."
       }
     },
     {
@@ -190,25 +171,6 @@
         "en": "Cuentas de la Copa del Rey 2027 tras la jornada 14 de la Liga Endesa, a 3 jornadas del corte: el Real Madrid (14-0) y el Valencia Basket, anfitrión, ya están dentro; el Barça es sexto (8-6), el Girona marca el corte y Unicaja, Murcia y Obra...",
         "tr": "Cuentas de la Copa del Rey 2027 tras la jornada 14 de la Liga Endesa, a 3 jornadas del corte: el Real Madrid (14-0) y el Valencia Basket, anfitrión, ya están dentro; el Barça es sexto (8-6), el Girona marca el corte y Unicaja, Murcia y Obra...",
         "el": "Cuentas de la Copa del Rey 2027 tras la jornada 14 de la Liga Endesa, a 3 jornadas del corte: el Real Madrid (14-0) y el Valencia Basket, anfitrión, ya están dentro; el Barça es sexto (8-6), el Girona marca el corte y Unicaja, Murcia y Obra..."
-      }
-    },
-    {
-      "id": 1800059849,
-      "source": "Gigantes del Basket",
-      "category": "official",
-      "url": "https://www.gigantes.com/liga-endesa/cuentas-barca-copa-2027/",
-      "published": "Mon, 28 Dec 2026 09:27:37 +0000",
-      "title": {
-        "es": "Qué tiene que hacer el Barça para jugar la Copa del Rey: Así están sus cuentas",
-        "en": "Qué tiene que hacer el Barça para jugar la Copa del Rey: Así están sus cuentas",
-        "tr": "Qué tiene que hacer el Barça para jugar la Copa del Rey: Así están sus cuentas",
-        "el": "Qué tiene que hacer el Barça para jugar la Copa del Rey: Así están sus cuentas"
-      },
-      "summary": {
-        "es": "El Barça es sexto en la Liga Endesa con un balance de 8-6 y un average de +67 a tres jornadas del corte de la Copa del Rey. Su próximo partido será el domingo 3 de enero (19:00) ante el Kosner Baskonia en el Palau Blaugrana. La entrada Qué ...",
-        "en": "El Barça es sexto en la Liga Endesa con un balance de 8-6 y un average de +67 a tres jornadas del corte de la Copa del Rey. Su próximo partido será el domingo 3 de enero (19:00) ante el Kosner Baskonia en el Palau Blaugrana. La entrada Qué ...",
-        "tr": "El Barça es sexto en la Liga Endesa con un balance de 8-6 y un average de +67 a tres jornadas del corte de la Copa del Rey. Su próximo partido será el domingo 3 de enero (19:00) ante el Kosner Baskonia en el Palau Blaugrana. La entrada Qué ...",
-        "el": "El Barça es sexto en la Liga Endesa con un balance de 8-6 y un average de +67 a tres jornadas del corte de la Copa del Rey. Su próximo partido será el domingo 3 de enero (19:00) ante el Kosner Baskonia en el Palau Blaugrana. La entrada Qué ..."
       }
     },
     {
@@ -326,117 +288,79 @@
       }
     },
     {
-      "id": 2030750094,
+      "id": 1002917872,
       "source": "Gazzetta.gr",
-      "category": "official",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598714/lesor-enopsei-fenermpahtse-den-prepei-na-hanoyme-tin-aytosygkentrosi",
-      "published": "Mon, 28 Dec 2026 20:22:41 +0200",
+      "category": "rumor",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598794/euroleague-iatriko-deltio-tis-imeras",
+      "published": "Tue, 29 Dec 2026 10:13:34 +0200",
       "title": {
-        "es": "Λεσόρ ενόψει Φενέρμπαχτσε: «Δεν πρέπει να χάνουμε την αυτοσυγκέντρωσή μας»",
-        "en": "Λεσόρ ενόψει Φενέρμπαχτσε: «Δεν πρέπει να χάνουμε την αυτοσυγκέντρωσή μας»",
-        "tr": "Λεσόρ ενόψει Φενέρμπαχτσε: «Δεν πρέπει να χάνουμε την αυτοσυγκέντρωσή μας»",
-        "el": "Λεσόρ ενόψει Φενέρμπαχτσε: «Δεν πρέπει να χάνουμε την αυτοσυγκέντρωσή μας»"
+        "es": "EuroLeague: Το ιατρικό δελτίο της ημέρας",
+        "en": "EuroLeague: Το ιατρικό δελτίο της ημέρας",
+        "tr": "EuroLeague: Το ιατρικό δελτίο της ημέρας",
+        "el": "EuroLeague: Το ιατρικό δελτίο της ημέρας"
       },
       "summary": {
-        "es": "Δείτε τα όσα ανέφερε ο Ματίας Λεσόρ ενόψει του αγώνα στην Κωνσταντινούπολη (29/12, 19:45) για την 20η αγωνιστική της Euroleague.",
-        "en": "Δείτε τα όσα ανέφερε ο Ματίας Λεσόρ ενόψει του αγώνα στην Κωνσταντινούπολη (29/12, 19:45) για την 20η αγωνιστική της Euroleague.",
-        "tr": "Δείτε τα όσα ανέφερε ο Ματίας Λεσόρ ενόψει του αγώνα στην Κωνσταντινούπολη (29/12, 19:45) για την 20η αγωνιστική της Euroleague.",
-        "el": "Δείτε τα όσα ανέφερε ο Ματίας Λεσόρ ενόψει του αγώνα στην Κωνσταντινούπολη (29/12, 19:45) για την 20η αγωνιστική της Euroleague."
+        "es": "Ανοίγει η αυλαία της 20ης αγωνιστικής στη EuroLeague με ενδιαφέροντα ματς αλλά και «πονοκεφάλους» για τους προπονητές. Το... απουσιολόγιο της ημέρας.",
+        "en": "Ανοίγει η αυλαία της 20ης αγωνιστικής στη EuroLeague με ενδιαφέροντα ματς αλλά και «πονοκεφάλους» για τους προπονητές. Το... απουσιολόγιο της ημέρας.",
+        "tr": "Ανοίγει η αυλαία της 20ης αγωνιστικής στη EuroLeague με ενδιαφέροντα ματς αλλά και «πονοκεφάλους» για τους προπονητές. Το... απουσιολόγιο της ημέρας.",
+        "el": "Ανοίγει η αυλαία της 20ης αγωνιστικής στη EuroLeague με ενδιαφέροντα ματς αλλά και «πονοκεφάλους» για τους προπονητές. Το... απουσιολόγιο της ημέρας."
       }
     },
     {
-      "id": 1212855827,
+      "id": 55613931,
       "source": "Gazzetta.gr",
       "category": "official",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598713/ntorsei-paremeine-sti-lista-toy-olympiakoy-sti-euroleague",
-      "published": "Mon, 28 Dec 2026 20:20:52 +0200",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598747/euroleague-12-paiktes-poy-perasan-kato-apo-ta-ranta-kai-kataferan-na",
+      "published": "Tue, 29 Dec 2026 10:00:00 +0200",
       "title": {
-        "es": "Ντόρσεϊ: Παρέμεινε στη λίστα του Ολυμπιακού στη EuroLeague",
-        "en": "Ντόρσεϊ: Παρέμεινε στη λίστα του Ολυμπιακού στη EuroLeague",
-        "tr": "Ντόρσεϊ: Παρέμεινε στη λίστα του Ολυμπιακού στη EuroLeague",
-        "el": "Ντόρσεϊ: Παρέμεινε στη λίστα του Ολυμπιακού στη EuroLeague"
+        "es": "EuroLeague: 12 παίκτες που πέρασαν κάτω από τα ραντάρ, αλλά κατάφεραν να ξεχωρίσουν στον πρώτο γύρο",
+        "en": "EuroLeague: 12 παίκτες που πέρασαν κάτω από τα ραντάρ, αλλά κατάφεραν να ξεχωρίσουν στον πρώτο γύρο",
+        "tr": "EuroLeague: 12 παίκτες που πέρασαν κάτω από τα ραντάρ, αλλά κατάφεραν να ξεχωρίσουν στον πρώτο γύρο",
+        "el": "EuroLeague: 12 παίκτες που πέρασαν κάτω από τα ραντάρ, αλλά κατάφεραν να ξεχωρίσουν στον πρώτο γύρο"
       },
       "summary": {
-        "es": "Ο Τάιλερ Ντόρσεϊ παρέμεινε στο ρόστερ του Ολυμπιακού το οποίο είναι δηλωμένο στη EuroLeague.",
-        "en": "Ο Τάιλερ Ντόρσεϊ παρέμεινε στο ρόστερ του Ολυμπιακού το οποίο είναι δηλωμένο στη EuroLeague.",
-        "tr": "Ο Τάιλερ Ντόρσεϊ παρέμεινε στο ρόστερ του Ολυμπιακού το οποίο είναι δηλωμένο στη EuroLeague.",
-        "el": "Ο Τάιλερ Ντόρσεϊ παρέμεινε στο ρόστερ του Ολυμπιακού το οποίο είναι δηλωμένο στη EuroLeague."
+        "es": "Δώδεκα παίκτες της EuroLeague που στο ξεκίνημα τους βρίσκονταν κάτω από τα ραντάρ και με τις εμφανίσεις τους έχουν στρέψει πάνω τους όλα τα βλέμματα της μπασκετικής Ευρώπης.",
+        "en": "Δώδεκα παίκτες της EuroLeague που στο ξεκίνημα τους βρίσκονταν κάτω από τα ραντάρ και με τις εμφανίσεις τους έχουν στρέψει πάνω τους όλα τα βλέμματα της μπασκετικής Ευρώπης.",
+        "tr": "Δώδεκα παίκτες της EuroLeague που στο ξεκίνημα τους βρίσκονταν κάτω από τα ραντάρ και με τις εμφανίσεις τους έχουν στρέψει πάνω τους όλα τα βλέμματα της μπασκετικής Ευρώπης.",
+        "el": "Δώδεκα παίκτες της EuroLeague που στο ξεκίνημα τους βρίσκονταν κάτω από τα ραντάρ και με τις εμφανίσεις τους έχουν στρέψει πάνω τους όλα τα βλέμματα της μπασκετικής Ευρώπης."
       }
     },
     {
-      "id": 468291841,
+      "id": 2152668916,
       "source": "Gazzetta.gr",
       "category": "official",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598710/euroleague-elixe-i-dioria-gia-alles-megagrafes-sti-diorganosi",
-      "published": "Mon, 28 Dec 2026 20:05:42 +0200",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598775/euroleague-poy-tha-deite-tin-ypoloipi-drasi",
+      "published": "Tue, 29 Dec 2026 08:38:18 +0200",
       "title": {
-        "es": "Euroleague: Έληξε η διορία για άλλες μεταγραφές στη διοργάνωση",
-        "en": "Euroleague: Έληξε η διορία για άλλες μεταγραφές στη διοργάνωση",
-        "tr": "Euroleague: Έληξε η διορία για άλλες μεταγραφές στη διοργάνωση",
-        "el": "Euroleague: Έληξε η διορία για άλλες μεταγραφές στη διοργάνωση"
+        "es": "EuroLeague: Πού θα δείτε την υπόλοιπη δράση",
+        "en": "EuroLeague: Πού θα δείτε την υπόλοιπη δράση",
+        "tr": "EuroLeague: Πού θα δείτε την υπόλοιπη δράση",
+        "el": "EuroLeague: Πού θα δείτε την υπόλοιπη δράση"
       },
       "summary": {
-        "es": "Μεταγραφές... τέλος για ομάδες εντός της Euroleague καθώς εξέπνευσε η διορία της 28ης Δεκεμβρίου.",
-        "en": "Μεταγραφές... τέλος για ομάδες εντός της Euroleague καθώς εξέπνευσε η διορία της 28ης Δεκεμβρίου.",
-        "tr": "Μεταγραφές... τέλος για ομάδες εντός της Euroleague καθώς εξέπνευσε η διορία της 28ης Δεκεμβρίου.",
-        "el": "Μεταγραφές... τέλος για ομάδες εντός της Euroleague καθώς εξέπνευσε η διορία της 28ης Δεκεμβρίου."
+        "es": "Πού θα δείτε τα υπόλοιπα ματς της ημέρας για την 20η αγωνιστική της EuroLeague.",
+        "en": "Πού θα δείτε τα υπόλοιπα ματς της ημέρας για την 20η αγωνιστική της EuroLeague.",
+        "tr": "Πού θα δείτε τα υπόλοιπα ματς της ημέρας για την 20η αγωνιστική της EuroLeague.",
+        "el": "Πού θα δείτε τα υπόλοιπα ματς της ημέρας για την 20η αγωνιστική της EuroLeague."
       }
     },
     {
-      "id": 237466184,
+      "id": 3128195271,
       "source": "Gazzetta.gr",
       "category": "official",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598707/omprantobits-moy-aresei-na-eimai-me-ton-saras-einai-apithanos-typos",
-      "published": "Mon, 28 Dec 2026 20:04:58 +0200",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598772/fenermpahtse-panathinaikos-poy-tha-deite-mats",
+      "published": "Tue, 29 Dec 2026 08:13:37 +0200",
       "title": {
-        "es": "Ομπράντοβιτς: «Μου αρέσει να είμαι με τον Σάρας, είναι απίθανος τύπος»",
-        "en": "Ομπράντοβιτς: «Μου αρέσει να είμαι με τον Σάρας, είναι απίθανος τύπος»",
-        "tr": "Ομπράντοβιτς: «Μου αρέσει να είμαι με τον Σάρας, είναι απίθανος τύπος»",
-        "el": "Ομπράντοβιτς: «Μου αρέσει να είμαι με τον Σάρας, είναι απίθανος τύπος»"
+        "es": "Φενέρμπαχτσε - Παναθηναϊκός: Πού θα δείτε το ματς",
+        "en": "Φενέρμπαχτσε - Παναθηναϊκός: Πού θα δείτε το ματς",
+        "tr": "Φενέρμπαχτσε - Παναθηναϊκός: Πού θα δείτε το ματς",
+        "el": "Φενέρμπαχτσε - Παναθηναϊκός: Πού θα δείτε το ματς"
       },
       "summary": {
-        "es": "Δείτε τα όσα ανέφερε ο Ζέλικο Ομπράντοβιτς ενόψει του αγώνα με τη Φενέρμπαχτσε (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "en": "Δείτε τα όσα ανέφερε ο Ζέλικο Ομπράντοβιτς ενόψει του αγώνα με τη Φενέρμπαχτσε (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "tr": "Δείτε τα όσα ανέφερε ο Ζέλικο Ομπράντοβιτς ενόψει του αγώνα με τη Φενέρμπαχτσε (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "el": "Δείτε τα όσα ανέφερε ο Ζέλικο Ομπράντοβιτς ενόψει του αγώνα με τη Φενέρμπαχτσε (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague."
-      }
-    },
-    {
-      "id": 3017226654,
-      "source": "Gazzetta.gr",
-      "category": "official",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598706/gioyzangk-enopsei-panathinaikoy-na-synehisoyme-apo-ekei-poy",
-      "published": "Mon, 28 Dec 2026 19:54:52 +0200",
-      "title": {
-        "es": "Γιούζανγκ ενόψει Παναθηναϊκού: «Να συνεχίσουμε από εκεί που σταματήσαμε»",
-        "en": "Γιούζανγκ ενόψει Παναθηναϊκού: «Να συνεχίσουμε από εκεί που σταματήσαμε»",
-        "tr": "Γιούζανγκ ενόψει Παναθηναϊκού: «Να συνεχίσουμε από εκεί που σταματήσαμε»",
-        "el": "Γιούζανγκ ενόψει Παναθηναϊκού: «Να συνεχίσουμε από εκεί που σταματήσαμε»"
-      },
-      "summary": {
-        "es": "Δείτε τα όσα ανέφερε ο Τζόνι Τζουζάνγκ ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "en": "Δείτε τα όσα ανέφερε ο Τζόνι Τζουζάνγκ ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "tr": "Δείτε τα όσα ανέφερε ο Τζόνι Τζουζάνγκ ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "el": "Δείτε τα όσα ανέφερε ο Τζόνι Τζουζάνγκ ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague."
-      }
-    },
-    {
-      "id": 1650833040,
-      "source": "Gazzetta.gr",
-      "category": "official",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598704/giasikebitsioys-apo-tis-pio-talantoyhes-omades-tis-euroleague-o",
-      "published": "Mon, 28 Dec 2026 19:46:23 +0200",
-      "title": {
-        "es": "Γιασικεβίτσιους: «Από τις πιο ταλαντούχες ομάδες της Euroleague ο Παναθηναϊκός»",
-        "en": "Γιασικεβίτσιους: «Από τις πιο ταλαντούχες ομάδες της Euroleague ο Παναθηναϊκός»",
-        "tr": "Γιασικεβίτσιους: «Από τις πιο ταλαντούχες ομάδες της Euroleague ο Παναθηναϊκός»",
-        "el": "Γιασικεβίτσιους: «Από τις πιο ταλαντούχες ομάδες της Euroleague ο Παναθηναϊκός»"
-      },
-      "summary": {
-        "es": "Δείτε τα όσα ανέφερε ο Σαρούνας Γιασικεβίτσιους ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "en": "Δείτε τα όσα ανέφερε ο Σαρούνας Γιασικεβίτσιους ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "tr": "Δείτε τα όσα ανέφερε ο Σαρούνας Γιασικεβίτσιους ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague.",
-        "el": "Δείτε τα όσα ανέφερε ο Σαρούνας Γιασικεβίτσιους ενόψει του αγώνα με τον Παναθηναϊκό (29/12, 19:45) στην Κωνσταντινούπολη για την 20η αγωνιστική της Euroleague."
+        "es": "Η Φενέρμπαχτσε υποδέχεται τον Παναθηναϊκό (29/12, 19:45, LIVE στο Gazzetta) στο ματς που ανοίγει την αυλαία της 20ης αγωνιστικής στη EuroLeague. Πού θα δείτε τον αγώνα.",
+        "en": "Η Φενέρμπαχτσε υποδέχεται τον Παναθηναϊκό (29/12, 19:45, LIVE στο Gazzetta) στο ματς που ανοίγει την αυλαία της 20ης αγωνιστικής στη EuroLeague. Πού θα δείτε τον αγώνα.",
+        "tr": "Η Φενέρμπαχτσε υποδέχεται τον Παναθηναϊκό (29/12, 19:45, LIVE στο Gazzetta) στο ματς που ανοίγει την αυλαία της 20ης αγωνιστικής στη EuroLeague. Πού θα δείτε τον αγώνα.",
+        "el": "Η Φενέρμπαχτσε υποδέχεται τον Παναθηναϊκό (29/12, 19:45, LIVE στο Gazzetta) στο ματς που ανοίγει την αυλαία της 20ης αγωνιστικής στη EuroLeague. Πού θα δείτε τον αγώνα."
       }
     },
     {

@@ -1,7 +1,26 @@
 {
-  "updated_at": "2027-01-01T00:51:13.070515+00:00",
-  "total": 16,
+  "updated_at": "2027-01-01T07:45:22.089129+00:00",
+  "total": 18,
   "items": [
+    {
+      "id": 1149630454,
+      "source": "Eurohoops",
+      "category": "official",
+      "url": "https://www.eurohoops.net/tr/nba-news-tr/2058107/wizards-2-eski-euroleague-oyuncusunu-serbest-birakti/",
+      "published": "Fri, 01 Jan 2027 07:07:57 +0000",
+      "title": {
+        "es": "Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı",
+        "en": "Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı",
+        "tr": "Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı",
+        "el": "Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı"
+      },
+      "summary": {
+        "es": "Washington Wizards iki eski EuroLeague oyuncusunu serbest bıraktı. The post Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı appeared first on Eurohoops .",
+        "en": "Washington Wizards iki eski EuroLeague oyuncusunu serbest bıraktı. The post Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı appeared first on Eurohoops .",
+        "tr": "Washington Wizards iki eski EuroLeague oyuncusunu serbest bıraktı. The post Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı appeared first on Eurohoops .",
+        "el": "Washington Wizards iki eski EuroLeague oyuncusunu serbest bıraktı. The post Wizards, 2 Eski EuroLeague Oyuncusunu Serbest Bıraktı appeared first on Eurohoops ."
+      }
+    },
     {
       "id": 350568932,
       "source": "Eurohoops",
@@ -98,22 +117,41 @@
       }
     },
     {
-      "id": 2378649112,
-      "source": "Eurohoops",
-      "category": "official",
-      "url": "https://www.eurohoops.net/es/euroleague-es/2058026/el-real-madrid-sigue-de-cerca-a-johnny-davis/",
-      "published": "Thu, 31 Dec 2026 13:39:23 +0000",
+      "id": 4202991890,
+      "source": "BasketNews",
+      "category": "rumor",
+      "url": "https://basketnews.com/news-248207-euroleague-transfer-market-2026-rosters-signings-rumors.html#utm_medium=rss&utm_content=news",
+      "published": "Thu, 31 Dec 2026 13:21:34 +0000",
       "title": {
-        "es": "El Real Madrid sigue de cerca a Johnny Davis",
-        "en": "El Real Madrid sigue de cerca a Johnny Davis",
-        "tr": "El Real Madrid sigue de cerca a Johnny Davis",
-        "el": "El Real Madrid sigue de cerca a Johnny Davis"
+        "es": "EuroLeague transfer market 2026: rosters, signings and rumors (updated 12/29)",
+        "en": "EuroLeague transfer market 2026: rosters, signings and rumors (updated 12/29)",
+        "tr": "EuroLeague transfer market 2026: rosters, signings and rumors (updated 12/29)",
+        "el": "EuroLeague transfer market 2026: rosters, signings and rumors (updated 12/29)"
       },
       "summary": {
-        "es": "Los blancos se fijan en el que fuera número 10 del Draft 2022, elegido por los Washington Wizards The post El Real Madrid sigue de cerca a Johnny Davis appeared first on Eurohoops .",
-        "en": "Los blancos se fijan en el que fuera número 10 del Draft 2022, elegido por los Washington Wizards The post El Real Madrid sigue de cerca a Johnny Davis appeared first on Eurohoops .",
-        "tr": "Los blancos se fijan en el que fuera número 10 del Draft 2022, elegido por los Washington Wizards The post El Real Madrid sigue de cerca a Johnny Davis appeared first on Eurohoops .",
-        "el": "Los blancos se fijan en el que fuera número 10 del Draft 2022, elegido por los Washington Wizards The post El Real Madrid sigue de cerca a Johnny Davis appeared first on Eurohoops ."
+        "es": "BasketNews presents its EuroLeague market tracker, featuring full rosters, contract situations, and player statuses for every team to keep readers up to date with the latest roster developments. Updated throughout the day, the tracker cover...",
+        "en": "BasketNews presents its EuroLeague market tracker, featuring full rosters, contract situations, and player statuses for every team to keep readers up to date with the latest roster developments. Updated throughout the day, the tracker cover...",
+        "tr": "BasketNews presents its EuroLeague market tracker, featuring full rosters, contract situations, and player statuses for every team to keep readers up to date with the latest roster developments. Updated throughout the day, the tracker cover...",
+        "el": "BasketNews presents its EuroLeague market tracker, featuring full rosters, contract situations, and player statuses for every team to keep readers up to date with the latest roster developments. Updated throughout the day, the tracker cover..."
+      }
+    },
+    {
+      "id": 380760800,
+      "source": "BasketNews",
+      "category": "official",
+      "url": "https://basketnews.com/news-262216-asvel-confirm-loan-agreement-with-crvena-zvezda-forward.html#utm_medium=rss&utm_content=news",
+      "published": "Thu, 31 Dec 2026 13:06:00 +0000",
+      "title": {
+        "es": "ASVEL confirm the arrival of Crvena Zvezda forward",
+        "en": "ASVEL confirm the arrival of Crvena Zvezda forward",
+        "tr": "ASVEL confirm the arrival of Crvena Zvezda forward",
+        "el": "ASVEL confirm the arrival of Crvena Zvezda forward"
+      },
+      "summary": {
+        "es": "LDLC ASVEL Villeurbanne have officially confirmed the arrival of Patrick Baldwin Jr .&nbsp; The 24-year-old power forward arrives on loan from Crvena Zvezda Meridianbet , to help bolster their injury ridden frontcourt until the end of the s...",
+        "en": "LDLC ASVEL Villeurbanne have officially confirmed the arrival of Patrick Baldwin Jr .&nbsp; The 24-year-old power forward arrives on loan from Crvena Zvezda Meridianbet , to help bolster their injury ridden frontcourt until the end of the s...",
+        "tr": "LDLC ASVEL Villeurbanne have officially confirmed the arrival of Patrick Baldwin Jr .&nbsp; The 24-year-old power forward arrives on loan from Crvena Zvezda Meridianbet , to help bolster their injury ridden frontcourt until the end of the s...",
+        "el": "LDLC ASVEL Villeurbanne have officially confirmed the arrival of Patrick Baldwin Jr .&nbsp; The 24-year-old power forward arrives on loan from Crvena Zvezda Meridianbet , to help bolster their injury ridden frontcourt until the end of the s..."
       }
     },
     {
